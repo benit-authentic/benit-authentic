@@ -67,7 +67,7 @@
 ## 🎵 Ma vibe du moment
 <div align="center">
   <a href="https://open.spotify.com/user/31qeqpfa3kqnnp4572eoqaucawtu">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31qeqpfa3kqnnp4572eoqaucawtu&count=5&unique=true" alt="Spotify recently played" />
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31qeqpfa3kqnnp4572eoqaucawtu" alt="Spotify recently played" />
   </a>
 </div>
 
