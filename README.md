@@ -111,16 +111,6 @@ Démo vidéo : [youtu.be/kr-WAdwqtSM](https://youtu.be/kr-WAdwqtSM)
 
 ---
 
-## Au-delà du code
-
-Quand je ne code pas, vous me trouverez en train de :
-- Dévorer des livres de développement personnel
-- Explorer de nouveaux genres musicaux
-- Dessiner et expérimenter des techniques artistiques
-- Capturer et retoucher des images
-
----
-
 ## Restons connectés !
 
 <div align="center">
