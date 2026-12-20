@@ -1,13 +1,15 @@
 <h1 align="center">Hey ! Moi c'est Bénit</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Développeur+Fullstack+Web+%26+Mobile;Passionné+de+tech+et+d'innovation;Créateur+de+solutions+utiles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Développeur+Fullstack+Web+%26+Mobile;CTO+%26+cofondateur+de+KBS-Digital;Lauréat+du+Timbuktoo+Innovation+Hackathon+2026" alt="Typing SVG" />
 </p>
 
-<p align="center">Développeur Web & Mobile — Passionné de tech, curieux par nature et toujours partant pour créer des solutions utiles.</p>
+<p align="center">Développeur full-stack web & mobile, CTO de KBS-Digital. Je conçois des applications complètes pour des clients réels, dont des institutions publiques.</p>
 
 ---
 
 ## À propos de moi
+
+Je développe KBS-Digital pour en faire une référence des solutions numériques en Afrique de l'Ouest.
 
 - **Développeur fullstack** web & mobile basé à **Lomé, Togo**
 - **Chief Technology Officer (CTO) et cofondateur** de **KBS-DIGITAL Sarl** (depuis septembre 2025)
@@ -15,20 +17,13 @@
 - **Master 1 Big Data** en cours à l'**UCAO-UUT**
 - Licence professionnelle en développement web et mobile, Université de Kara (2021 – 2025)
 - Missions réalisées pour des clients réels, dont des institutions municipales et régionales
-- En formation continue sur **Python** et **l'intégration de l'IA dans les applications**
-- J'aime concevoir des projets concrets et structurés, en équipe ou en solo
-- Passionné de **développement personnel** pour progresser aussi humainement
-
-> *"Créer du code, c'est résoudre des problèmes. Créer de la valeur, c'est penser au-delà du code."*
 
 ---
 
-## Ce que je fais actuellement
+## Distinctions
 
-- Master 1 Big Data à l'UCAO-UUT, en parallèle de la direction technique de KBS-Digital
-- J'explore le **prompt engineering** et les possibilités de l'IA dans les apps modernes
-- **J'apprends** : Python, IA et son intégration dans les applications
-- **Objectif** : Devenir développeur fullstack confirmé et explorer l'IA
+- **1er Prix, Timbuktoo Innovation Hackathon** (Campus Africa, Université de Kara, juillet 2026) : VitalLien, solution de santé digitale assistée par IA
+- **Solution lauréate, Kara Bootcamp on Digital Skills and Innovation** (septembre 2025) : AgroNova Togo, solution agritech basée sur l'IA
 
 ---
 
@@ -61,13 +56,6 @@ Démo vidéo : [youtu.be/kr-WAdwqtSM](https://youtu.be/kr-WAdwqtSM)
 - **Chef T (FoodTech)** : site vitrine ([chef-t.tg](https://www.chef-t.tg/)) et application de commande en ligne et de gestion de restauration. React · Node.js
 - **SnapSell** : marketplace d'articles d'occasion avec chat en temps réel et système de notation (sujet de mon mémoire de licence). Flutter · Next.js · Node.js
 - **Gestion Comptabilité Matières** : gestion des stocks et des actifs pour l'Université de Kara. Laravel · React
-
----
-
-## Distinctions
-
-- **1er Prix, Timbuktoo Innovation Hackathon** (Campus Africa, Université de Kara, juillet 2026) : VitalLien, solution de santé digitale assistée par IA
-- **Solution lauréate, Kara Bootcamp on Digital Skills and Innovation** (septembre 2025) : AgroNova Togo, solution agritech basée sur l'IA
 
 ---
 
